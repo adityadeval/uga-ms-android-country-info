@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textView_Welcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="36dp"
+        android:layout_marginRight="36dp"
+        android:text="Welcome! Please select a country of your choice from the drop down. Then select either of the two buttons, to get an overview or detailed information about your selected country."
+        android:textAllCaps="false"
+        android:textColor="#673AB7"
+        android:textColorHighlight="#000000" />
+
+    <Spinner
+        android:id="@+id/spinner_Country"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="32dp"
+        android:entries="@array/Countries_Array"
+        android:prompt="@string/Prompt" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="32dp"
+        android:layout_marginRight="36dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/button_Overview"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="16dp"
+            android:text="Overview"
+            android:textAllCaps="false" />
+
+        <Button
+            android:id="@+id/button_Details"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Details"
+            android:textAllCaps="false" />
+    </LinearLayout>
+
+</LinearLayout>

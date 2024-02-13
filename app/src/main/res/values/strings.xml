@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">CountryInfo</string>
+    <string name="Prompt">Select a country</string>
+    <string-array name="Countries_Array">
+        <item>Greece</item>
+        <item>Sweden</item>
+        <item>India</item>
+        <item>Netherlands</item>
+        <item>Japan</item>
+    </string-array>
+</resources>
